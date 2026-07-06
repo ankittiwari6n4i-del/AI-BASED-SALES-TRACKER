@@ -1,0 +1,244 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    display:flex;
+    background:#f4f6f9;
+}
+
+.sidebar{
+    width:250px;
+    min-height:100vh;
+    background:#0B1F3A;
+    color:white;
+}
+
+.logo{
+    padding:25px;
+    text-align:center;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:15px 25px;
+}
+
+.sidebar ul li a:hover{
+    background:#1f4db8;
+}
+
+.main-content{
+    flex:1;
+    padding:20px;
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:25px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card p{
+    margin-top:10px;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.table-section{
+    background:rgb(101, 143, 198);
+    margin-top:30px;
+    padding:20px;
+    border-radius:12px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+table th,
+table td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+    text-align:left;
+}
+
+table th{
+    background:#f4f6f9;
+}
+
+body{
+    background:#f4f7fe;
+    font-family:Arial;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    margin-top:20px;
+}
+
+.card{
+    color:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.card p{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.sales{
+    background:linear-gradient(135deg,#10b981,#059669);
+}
+
+.expense{
+    background:linear-gradient(135deg,#ef4444,#dc2626);
+}
+
+.profit{
+    background:linear-gradient(135deg,#3b82f6,#2563eb);
+}
+
+.order{
+    background:linear-gradient(135deg,#f59e0b,#d97706);
+}
+
+.product{
+    background:linear-gradient(135deg,#8b5cf6,#7c3aed);
+}
+
+.customer{
+    background:linear-gradient(135deg,#ec4899,#db2777);
+}
+
+.table-section{
+    margin-top:30px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#2563eb;
+    color:rgb(18, 17, 17);
+    padding:12px;
+}
+
+td{
+    padding:12px;
+    border-bottom:1px solid #111010;
+}
+
+tr:hover{
+    background:#f8fafc;
+}
+
+.completed{
+    color:green;
+    font-weight:bold;
+}
+
+.pending{
+    color:orange;
+    font-weight:bold;
+}
+table th{
+    color:#000;
+    font-weight:bold;
+    padding:10px;
+    text-align:left;
+}
+
+table td{
+    color:#000;
+    font-size:15px;
+    font-weight:500;
+    padding:10px;
+}
+
+.table-section{
+    background:white;
+}
+
+.status{
+    color:green !important;
+    font-weight:bold;
+}
+
+/* Recent Sales Table Fix */
+
+.recent-sales{
+    background:#fff;
+    color:#000;
+}
+
+.recent-sales table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.recent-sales th{
+    color:#000 !important;
+    font-weight:bold;
+    padding:12px;
+    text-align:left;
+}
+
+.recent-sales td{
+    color:#000 !important;
+    font-size:15px;
+    font-weight:500;
+    padding:12px;
+}
+
+.recent-sales tr{
+    background:#fff;
+}
+
+.recent-sales .completed{
+    color:green !important;
+    font-weight:bold;
+}
